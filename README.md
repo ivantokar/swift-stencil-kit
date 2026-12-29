@@ -1,5 +1,8 @@
 # SwiftStencilKit
 
+[![Swift versions](https://img.shields.io/endpoint?url=https%3A%2F%2Fswiftpackageindex.com%2Fapi%2Fpackages%2Fivantokar%2Fswift-stencil-kit%2Fbadge%3Ftype%3Dswift-versions)](https://swiftpackageindex.com/ivantokar/swift-stencil-kit)
+[![Platforms](https://img.shields.io/endpoint?url=https%3A%2F%2Fswiftpackageindex.com%2Fapi%2Fpackages%2Fivantokar%2Fswift-stencil-kit%2Fbadge%3Ftype%3Dplatforms)](https://swiftpackageindex.com/ivantokar/swift-stencil-kit)
+
 A Swift library that provides string transformation functions as both **Stencil template filters** and **Swift String extensions**. Useful for code generators, CLI tools, and any project that needs consistent string transformations across templates and Swift code.
 
 ```swift
